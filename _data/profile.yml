@@ -3,11 +3,11 @@ secondary_name: ""
 navbar_name: "Ruizhe Li"
 
 positions:
-- logo: /assets/images/badges/校徽.png  # Logo is optional
-  name:  Southern University of Science and Technology
+- logo: /assets/images/badges/cuhksz.png  # Logo is optional
+  name:  The Chinese University of Hong Kong, Shenzhen.
 
 
-email: "12212830@mail.sustech.edu.cn"
+email: "ruizheli@link.cuhk.edu.cn"
 # cv_link: link-to-your-cv-file
 gscholar: "https://scholar.google.com/citations?user=-vQJy2cAAAAJ&hl=en&authuser=1"
 github: "Richard99998"
@@ -37,7 +37,7 @@ short_bio: >-
       How can the inductive bias of optimization problems be leveraged to design learning-based architectures that achieve <em>both universality and efficiency (in terms of training and generalization)</em>?
     </li>
     <li>
-      How can we design computationally efficient methods that guarantee solution feasibility, even in non-convex settings?
+      How can we use neural operators to replace part of the algorithms to make neural algorithm reasoning more reliable and efficient?
     </li>
     <li>
       How can we design interpretable methods for learning to optimize that extend beyond deep unrolling?
