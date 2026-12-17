@@ -37,10 +37,7 @@ short_bio: >-
       How can the inductive bias of optimization problems be leveraged to design learning-based architectures that achieve <em>both universality and efficiency (in terms of training and generalization)</em>?
     </li>
     <li>
-      How can we use neural operators to replace part of the algorithms to make neural algorithm reasoning more reliable and efficient?
-    </li>
-    <li>
-      How can we design interpretable methods for learning to optimize that extend beyond deep unrolling?
+      How can we design better training methods for neural networks to help scale deeper and stronger NNs? (Also interested in architecture representation power, somehow)
     </li>
   </ol>
   
