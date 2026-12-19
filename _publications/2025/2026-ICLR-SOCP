@@ -21,7 +21,7 @@ abstract: >-
   achieving superior prediction accuracy with significantly fewer parameters than fully connected neural networks.
 cover:          /assets/images/covers/nips_workshop_2025.png
 authors:
-  - Ruizhe Li
+  - Ruizhe Li*
   - Enming Liang#
   - Minghua Chen#
 #links:
