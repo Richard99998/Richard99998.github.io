@@ -30,7 +30,7 @@ abstract: >-
   GNN backbones confirm our symmetry guarantees, and show that canonicalization generally 
   improves in-distribution accuracy and consistently improves robustness to coefficient ranges 
   unseen during training, at modest overhead.
-cover:          /assets/images/covers/nips_workshop_2025.png
+cover:          /assets/images/covers/LP-Canonicalization.png
 authors:
   - Ruizhe Li
   - Jialin Liu
