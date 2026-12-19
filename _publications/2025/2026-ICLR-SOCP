@@ -5,7 +5,7 @@ selected:       true
 pub:            "ICLR"
 # pub_pre:        "Submitted to "
 # pub_post:       'Under review.'
-pub_last:       ' <span class="badge badge-pill badge-publication badge-success">Poster</span>'
+pub_last:       ' <span class="badge badge-pill badge-publication badge-success">Sole First Author</span>'
 pub_date:       "2026 (Short version:2025 NeurIPS Workshop on GPU-Accelerated and Scalable Optimization)"
 
 abstract: >-
@@ -21,7 +21,7 @@ abstract: >-
   achieving superior prediction accuracy with significantly fewer parameters than fully connected neural networks.
 cover:          /assets/images/covers/nips_workshop_2025.png
 authors:
-  - Ruizhe Li*
+  - Ruizhe Li
   - Enming Liang#
   - Minghua Chen#
 #links:
