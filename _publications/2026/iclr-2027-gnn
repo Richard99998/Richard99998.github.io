@@ -23,8 +23,8 @@ abstract: >-
   representative of its rescaling-equivalent formulations, applies a permutation-
   equivariant GNN, and transforms the prediction back to the original coordinates.
   The resulting model is equivariant to both permutations and rescalings, without
-  sacrificing the expressive power of the backbone. We prove that every LP ad
-  mits such a canonicalization, and compute it via a unified energy-based objective,
+  sacrificing the expressive power of the backbone. We prove that every LP admits
+  such a canonicalization, and compute it via a unified energy-based objective,
   solved by smooth, unconstrained optimization with per-iteration cost linear in the
   number of nonzero coefficients. Finally, experiments across LP distributions and
   GNN backbones confirm our symmetry guarantees, and show that canonicalization generally 
