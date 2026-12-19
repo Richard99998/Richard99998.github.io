@@ -5,7 +5,7 @@ selected:       true
 pub:            "ICLR"
 # pub_pre:        "Submitted to "
 # pub_post:       'Under review.'
-pub_last:       ' <span class="badge badge-pill badge-publication badge-success">To appear</span>'
+pub_last:       ' <span class="badge badge-pill badge-publication badge-success">Sole First Author</span>'
 pub_date:       "2027"
 
 abstract: >-
@@ -32,10 +32,10 @@ abstract: >-
   unseen during training, at modest overhead.
 cover:          /assets/images/covers/nips_workshop_2025.png
 authors:
-  - Ruizhe Li*
+  - Ruizhe Li
+  - Jialin Liu
   - Enming Liang
-  - Jialin Liu#
-  - Minghua Chen#
+  - Minghua Chen
 links:
   Code: Soon will be open-source
   #Unsplash: https://unsplash.com/photos/sliced-in-half-pineapple--_PLJZmHZzk
